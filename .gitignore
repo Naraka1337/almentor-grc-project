@@ -1,0 +1,11 @@
+# Temporary Excel / Office / LibreOffice / ONLYOFFICE lock files
+~$*.xlsx
+~$*.docx
+~$*.pptx
+.~lock.*#
+*.tmp
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
